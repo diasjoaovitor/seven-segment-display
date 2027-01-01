@@ -2,6 +2,8 @@
 
 Simulação de um display de 7 segmentos que mostra, em hexadecimal, um número de 4 bits.
 
+**[Acesse o site](https://diasjoaovitor.github.io/seven-segment-display/)**
+
 <p align="center">
   <img src=".github/screenshot.png" alt="Display mostrando a letra A, com os bits 1010" width="700">
 </p>
